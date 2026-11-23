@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; --texto: #1d2b24; --fondo: #f6f3ea; --acento: #0f7a52; }
+@media (prefers-color-scheme: dark) { :root { --texto: #e9eee9; --fondo: #10201a; --acento: #4fd19b; } }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.6 system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+h1 { font-size: 2rem; margin: 0 0 8px; }
+h2 { font-size: 1.2rem; margin-top: 32px; }
+a { color: var(--acento); }
+.fecha { opacity: .7; margin-top: 0; }
